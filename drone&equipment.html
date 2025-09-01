@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyTrek Drone Rentalst(Drones)</title>
+
+    <!-- fontawsome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/regular.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- css -->
+    <link rel="stylesheet" href="./css/drone&equipment.css">
+
+</head>
+
+<body>
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center text-white" href="#">
+                    <img src="./images/logo.png" alt="Drone Logo" class="logo-img">
+                </a>
+
+                <!-- Toggle button for mobile -->
+                <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Links -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./service.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="./drone&equipment.html">Drone & Equipment</a>
+                        </li>
+                        <li class="nav-item me-5">
+                            <a class="nav-link me-5" href="./contact.html">Contact us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="./login.html" class="btn btn-custom">Get Started</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="container py-4">
+                <div class="row align-items-center mb-3 g-2">
+                    <!-- Title -->
+                    <div class="col-12 col-md-3">
+                        <h4 class="fw-bold mb-0">Drone List</h4>
+                    </div>
+
+                    <!-- Search -->
+                    <div class="col-12 col-md-6">
+                        <input type="text" class="form-control" placeholder="🔍 Search">
+                    </div>
+
+                    <!-- Sort -->
+                    <div class="col-12 col-md-3">
+                        <select class="form-select">
+                            <option>Sort by</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <!-- Filters -->
+                    <div class="col-lg-3 mb-4">
+                        <div class="filters">
+                            <h5 class="mb-3">Filters</h5>
+
+                            <p class="fw-bold">Category</p>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="cat1">
+                                <label class="form-check-label" for="cat1">Courier Drone Delivery</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="cat2">
+                                <label class="form-check-label" for="cat2">Aerial Photography</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="cat3">
+                                <label class="form-check-label" for="cat3">Mapping & Surveying</label>
+                            </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="cat4">
+                                <label class="form-check-label" for="cat4">Agricultural</label>
+                            </div>
+
+                            <p class="fw-bold">Price</p>
+                            <input type="range" class="form-range mb-3" min="100" max="5000">
+                            <p>Price: $100-$1000</p>
+
+                            <p class="fw-bold">Customer Ratings</p>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="rating" id="r1">
+                                <label class="form-check-label" for="r1">4★ & above</label>
+                            </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="radio" name="rating" id="r2">
+                                <label class="form-check-label" for="r2">3★ & above</label>
+                            </div>
+
+                            <p class="fw-bold">Weight</p>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="w1">
+                                <label class="form-check-label" for="w1">1kg - 2kg</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="w2">
+                                <label class="form-check-label" for="w2">2kg - 5kg</label>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Product List -->
+                    <div class="col-lg-9">
+                        <!-- Product Grid -->
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/1st Drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/2 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Grid -->
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/3 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="#" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/4 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Grid -->
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/1st Drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/2 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Grid -->
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/3 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/4 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="#" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product Grid -->
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/1st Drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="product-card m-2">
+                                    <img src="./images/2 drone.png" alt="Drone">
+                                    <p class="category">Courier <span>▪</span> Rent</p>
+                                    <h5 class="product-title">Download Ninja</h5>
+                                    <div class="rating">★★★★★</div>
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <p class="price">$100.00</p>
+                                        <a href="./details.html" class="btn btn-outline-danger">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Pagination -->
+                        <nav class="mt-4">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item active">
+                                    <a class="page-link" href="#">1</a>
+                                </li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#">2</a>
+                                </li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#">3</a>
+                                </li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#">4</a>
+                                </li>
+                                <li class="page-item">
+                                    <a class="page-link next" href="#">Next</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container text-center">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-6 text-md-start text-center mb-2 mb-md-0">
+                    <i class="fa-regular fa-envelope"></i><span class="ms-2">Subscribe to newsletter</span>
+                </div>
+                <div class="col-md-6">
+                    <form class="d-flex justify-content-center justify-content-md-end">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="ms-2">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <!-- Logo & Info -->
+                <div class="col-md-3">
+                    <img src="./images/logo.png" alt="logo">
+                    <p>We offer fast courier, stunning aerial visuals, precise mapping, and smart agricultural drone
+                        services.</p>
+                    <div class="footer-social">
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./drone&equipment.html">Drone & Equipments</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <!-- Services -->
+                <div class="col-md-3">
+                    <h5>Services</h5>
+                    <ul>
+                        <li><a href="#">Courier Drone Delivery</a></li>
+                        <li><a href="#">Areal Photo & Videography</a></li>
+                        <li><a href="#">Mapping & Surveying</a></li>
+                        <li><a href="#">Agricultural Field</a></li>
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <ul>
+                        <li><a href="#"><i class="fa-solid fa-phone-volume"></i> +91-7044399964</a></li>
+                        <li><a href="#"><i class="fa-regular fa-envelope"></i> skytrek2025@gmail.com</a></li>
+                        <li><a href="#"><i class="fa-solid fa-location-dot"></i> Gangulybagan, Ashok Road, 70084</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom Footer -->
+        <div class="footer-bottom mt-4 pt-3">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="mb-2 mb-md-0">Copyright © 2025 SKYTREK, All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Terms of Services</a>
+                    <span class="dot">•</span>
+                    <a href="#">Privacy Policy</a>
+                    <span class="dot">•</span>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+    <!-- jQuery + Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    <!-- js -->
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
